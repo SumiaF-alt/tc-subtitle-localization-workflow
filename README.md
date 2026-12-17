@@ -20,6 +20,10 @@ Without relying on commercial Localization Management Systems (TMS), I architect
 * **Three-Tier Quality Assurance:** Combined automated spreadsheet parameter checks (CPS, CPL ≤ 42, max 2 lines), native human review, and an **extended post-QA GPT linguistic cross-check** with structured cross-check sheets and mandatory human sign-off.
 * **End-to-End Delivery:** Managed volunteer onboarding (instructional videos, in-sheet guides, structured briefs), progress tracking, and final delivery of **10 validated UTF-8 `.srt` files** complete with contributor acknowledgements.
 
+## 🎥 Workflow & System Video Walkthrough
+
+▶️ **[Watch Full Workflow & Subtitle Preview Player Demo (03:07 Walkthrough)](https://youtu.be/izZJ2uCNclE)**
+
 ---
 
 ## 🖼️ System & User Interface Overview
